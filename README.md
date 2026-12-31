@@ -14,6 +14,8 @@ MyFolio/
 ├── assets/
 │   ├── Skill_gap.png
 │   └── Automotive_sales.mp4
+├── resume/
+│   └── Ashika_S_A_Resume.pdf
 ├── .gitignore
 └── README.md
 ```
